@@ -1,0 +1,15 @@
+{
+    "name": "transito/mvc-simples-php",
+    "autoload": {
+        "psr-4": {
+            "Transito\\MvcSimplesPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ackin.Dev",
+            "email": "ackinlino123@gmail.com"
+        }
+    ],
+    "require": {}
+}
